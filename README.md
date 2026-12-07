@@ -66,6 +66,8 @@ See my repositories for the latest code, scope, and project status.
 <p align="center" style="margin: 0; padding: 0; text-align: center;">
   <a href="https://www.python.org/" target="_blank" title="Python"><img src="https://skillicons.dev/icons?i=python" alt="Python" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
+  <a href="https://www.java.com" target="_blank" title="Java"><img src="https://skillicons.dev/icons?i=java" alt="Java" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
+ <a href="https://www.gnu.org/software/bash/" target="_blank" title="Bash"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>  
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
   <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" style="border: 2px solid #0e75b6; border-radius: 12px; padding: 8px; margin: 4px; height: 100px; width: 100px;" /></a>
@@ -136,3 +138,4 @@ I use AI tools to support coding, debugging, planning, research, and prototyping
 ---
 
 <p align="center"><i>Building with curiosity. Shipping with purpose.</i></p>
+
